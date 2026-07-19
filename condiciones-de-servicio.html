@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Condiciones de Servicio · ALU Café & Deli</title>
+<meta name="description" content="Condiciones de Servicio de ALU Café & Deli: términos de uso del sitio y de nuestras integraciones con Facebook e Instagram." />
+<meta name="robots" content="index, follow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --sage:#8a9a5e;
+    --sage-deep:#6f7d49;
+    --mint:#79c6bd;
+    --mint-soft:#a7dcd5;
+    --cream:#f6f1e7;
+    --cream-2:#efe7d6;
+    --wood:#b07a4f;
+    --ink:#2c2a24;
+    --ink-soft:#5c574c;
+    --line:rgba(44,42,36,.12);
+    --r:18px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Jost',sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:400;line-height:1.12;letter-spacing:-.01em}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .eyebrow{
+    font-size:.74rem;letter-spacing:.32em;text-transform:uppercase;
+    font-weight:500;color:var(--sage-deep);
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,241,231,.82);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Fraunces',serif}
+  .brand .mark{
+    width:38px;height:38px;border-radius:50%;
+    background:var(--mint);display:grid;place-items:center;flex:none;
+  }
+  .brand .mark svg{width:21px;height:21px}
+  .brand .name{font-size:1.4rem;letter-spacing:.18em;font-weight:500}
+  .brand .sub{font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-top:-2px}
+  .navlinks{display:flex;gap:34px;align-items:center}
+  .navlinks a{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);transition:color .2s}
+  .navlinks a:hover{color:var(--ink)}
+  .btn{
+    display:inline-block;padding:11px 24px;border-radius:100px;
+    background:var(--ink);color:var(--cream);
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    transition:transform .2s, background .2s;
+  }
+  .btn:hover{background:var(--sage-deep);transform:translateY(-1px)}
+
+  /* ---------- LEGAL HERO ---------- */
+  .legal-hero{padding:64px 0 30px;border-bottom:1px solid var(--line)}
+  .legal-hero h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:16px 0 14px}
+  .legal-hero h1 em{font-style:italic;color:var(--sage-deep)}
+  .legal-hero .updated{color:var(--ink-soft);font-size:.92rem;letter-spacing:.04em}
+
+  /* ---------- LEGAL BODY ---------- */
+  .legal{padding:56px 0 96px}
+  .legal-grid{display:grid;grid-template-columns:230px 1fr;gap:64px;align-items:start}
+  .toc{position:sticky;top:96px}
+  .toc h4{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-deep);margin-bottom:14px;font-family:'Jost',sans-serif;font-weight:600}
+  .toc a{display:block;color:var(--ink-soft);font-size:.9rem;padding:6px 0;transition:color .2s;border-left:2px solid transparent;padding-left:12px;margin-left:-14px}
+  .toc a:hover{color:var(--ink);border-left-color:var(--mint)}
+  .legal-content h2{font-size:clamp(1.5rem,3vw,2rem);margin:44px 0 14px;scroll-margin-top:96px}
+  .legal-content h2:first-child{margin-top:0}
+  .legal-content h3{font-size:1.2rem;margin:24px 0 8px}
+  .legal-content p{color:var(--ink-soft);font-size:1.03rem;margin-bottom:14px;max-width:66ch}
+  .legal-content ul{color:var(--ink-soft);font-size:1.03rem;margin:0 0 16px 0;padding-left:22px;max-width:66ch}
+  .legal-content li{margin-bottom:8px}
+  .legal-content a.inline{color:var(--sage-deep);text-decoration:underline;text-underline-offset:2px}
+  .legal-content strong{color:var(--ink);font-weight:600}
+  .callout{
+    background:var(--cream-2);border-radius:var(--r);padding:26px 30px;margin:22px 0;
+    border-left:4px solid var(--mint);
+  }
+  .callout h3{margin-top:0}
+  .callout p{margin-bottom:0;max-width:none}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--cream-2);padding:64px 0 32px;border-top:1px solid var(--line)}
+  .foot-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+  .foot-brand{max-width:34ch}
+  .foot-brand p{color:var(--ink-soft);margin-top:14px;font-size:.95rem}
+  .foot-links{display:flex;gap:60px;flex-wrap:wrap}
+  .foot-col h4{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-deep);margin-bottom:14px;font-family:'Jost',sans-serif;font-weight:600}
+  .foot-col a{display:block;color:var(--ink-soft);font-size:.95rem;padding:5px 0;transition:color .2s}
+  .foot-col a:hover{color:var(--ink)}
+  .foot-bottom{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem;color:var(--ink-soft)}
+
+  @media(max-width:900px){
+    .legal-grid{grid-template-columns:1fr;gap:32px}
+    .toc{position:static}
+    .navlinks{display:none}
+  }
+  @media(max-width:560px){
+    .wrap{padding:0 20px}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">
+        <span class="mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/>
+            <path d="M16 9h2.5a2.5 2.5 0 0 1 0 5H16"/>
+            <path d="M7 3c-.5 1 .5 1.5 0 2.5M11 3c-.5 1 .5 1.5 0 2.5"/>
+          </svg>
+        </span>
+        <span>
+          <span class="name">ALU</span>
+          <span class="sub">Café & Deli</span>
+        </span>
+      </a>
+      <div class="navlinks">
+        <a href="/#nosotros">Nosotros</a>
+        <a href="/#menu">Menú</a>
+        <a href="/#especialidad">Café</a>
+        <a href="/#galeria">Galería</a>
+        <a href="/#visitanos">Visitanos</a>
+      </div>
+      <a class="btn" href="/">Volver al inicio</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="legal-hero wrap">
+    <span class="eyebrow">Legal</span>
+    <h1>Condiciones de <em>Servicio</em></h1>
+    <p class="updated">Última actualización: 19 de julio de 2026</p>
+  </section>
+
+  <!-- BODY -->
+  <section class="legal wrap">
+    <div class="legal-grid">
+
+      <aside class="toc">
+        <h4>Contenido</h4>
+        <a href="#aceptacion">1. Aceptación</a>
+        <a href="#servicio">2. El servicio</a>
+        <a href="#uso">3. Uso aceptable</a>
+        <a href="#meta">4. Integración con Meta</a>
+        <a href="#cuentas">5. Cuentas y accesos</a>
+        <a href="#propiedad">6. Propiedad intelectual</a>
+        <a href="#responsabilidad">7. Responsabilidad</a>
+        <a href="#disponibilidad">8. Disponibilidad</a>
+        <a href="#modificaciones">9. Modificaciones</a>
+        <a href="#ley">10. Ley aplicable</a>
+        <a href="#contacto">11. Contacto</a>
+      </aside>
+
+      <div class="legal-content">
+        <p>Estas Condiciones de Servicio ("Condiciones") regulan el uso del sitio <strong>alucafe.com</strong> y de cualquier aplicación o integración operada por <strong>ALU Café & Deli</strong> ("ALU", "nosotros"), incluidas las funciones conectadas con Facebook e Instagram. Al usar nuestros servicios aceptás estas Condiciones.</p>
+
+        <h2 id="aceptacion">1. Aceptación de las Condiciones</h2>
+        <p>Al acceder o utilizar nuestro sitio, app o integraciones, confirmás que leíste, entendiste y aceptás estas Condiciones y nuestra <a class="inline" href="/politica-de-privacidad">Política de Privacidad</a>. Si no estás de acuerdo, te pedimos que no uses el servicio.</p>
+
+        <h2 id="servicio">2. Descripción del servicio</h2>
+        <p>ALU es una cafetería y deli. A través de nuestro sitio y de nuestras integraciones ofrecemos información sobre productos, horarios y ubicación, y facilitamos el contacto, reservas y pedidos. Algunas funciones pueden apoyarse en plataformas de terceros como Facebook e Instagram.</p>
+
+        <h2 id="uso">3. Uso aceptable</h2>
+        <p>Al usar nuestros servicios, te comprometés a:</p>
+        <ul>
+          <li>Proporcionar información veraz y actualizada.</li>
+          <li>No usar el servicio con fines ilícitos, fraudulentos o que dañen a terceros.</li>
+          <li>No intentar acceder sin autorización a nuestros sistemas ni interferir en su funcionamiento.</li>
+          <li>Respetar los derechos de propiedad intelectual y las políticas de las plataformas de terceros.</li>
+        </ul>
+
+        <h2 id="meta">4. Integración con Facebook e Instagram (Meta)</h2>
+        <p>Cuando usás funciones conectadas con plataformas de Meta, también quedás sujeto a las condiciones y políticas de Meta Platforms, Inc. Nuestra app solicita únicamente los permisos necesarios para operar y trata la información conforme a nuestra <a class="inline" href="/politica-de-privacidad">Política de Privacidad</a>. Podés revocar los permisos en cualquier momento desde la configuración de tu cuenta de Facebook o Instagram.</p>
+
+        <h2 id="cuentas">5. Cuentas y accesos</h2>
+        <p>Si accedés mediante un inicio de sesión de terceros (por ejemplo, Facebook), sos responsable de la actividad realizada bajo tu acceso. Podemos suspender o restringir el acceso ante un uso indebido de estas Condiciones.</p>
+
+        <h2 id="propiedad">6. Propiedad intelectual</h2>
+        <p>El nombre ALU, el logotipo, los textos, imágenes y demás contenidos del sitio son propiedad de ALU Café & Deli o de sus licenciantes y están protegidos por la ley. No podés reproducirlos ni usarlos con fines comerciales sin nuestro consentimiento previo por escrito.</p>
+
+        <h2 id="responsabilidad">7. Limitación de responsabilidad</h2>
+        <p>El servicio se ofrece "tal cual". En la medida permitida por la ley, ALU no será responsable de daños indirectos o incidentales derivados del uso o de la imposibilidad de uso del servicio, ni del contenido o funcionamiento de plataformas de terceros. Nada en estas Condiciones limita responsabilidades que no puedan excluirse legalmente.</p>
+
+        <h2 id="disponibilidad">8. Disponibilidad</h2>
+        <p>Procuramos mantener el servicio disponible, pero no garantizamos que sea ininterrumpido o libre de errores. Podemos modificar, suspender o discontinuar funciones en cualquier momento.</p>
+
+        <h2 id="modificaciones">9. Modificaciones de las Condiciones</h2>
+        <p>Podemos actualizar estas Condiciones. Publicaremos la versión vigente en esta página con su fecha de actualización. El uso continuado del servicio tras los cambios implica su aceptación.</p>
+
+        <h2 id="ley">10. Ley aplicable</h2>
+        <p>Estas Condiciones se rigen por la legislación aplicable en el lugar donde ALU Café & Deli opera. Cualquier controversia se someterá a los tribunales competentes de dicha jurisdicción.</p>
+
+        <h2 id="contacto">11. Contacto</h2>
+        <div class="callout">
+          <h3>¿Dudas?</h3>
+          <p>Ante cualquier consulta sobre estas Condiciones de Servicio, escribinos a <a class="inline" href="mailto:hola@alucafe.com">hola@alucafe.com</a>.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/">
+          <span class="mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/>
+              <path d="M16 9h2.5a2.5 2.5 0 0 1 0 5H16"/>
+              <path d="M7 3c-.5 1 .5 1.5 0 2.5M11 3c-.5 1 .5 1.5 0 2.5"/>
+            </svg>
+          </span>
+          <span><span class="name">ALU</span><span class="sub">Café & Deli</span></span>
+        </a>
+        <p>Café de especialidad y deli hecho a mano. Hola, ALU te está esperando.</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h4>Navegá</h4>
+          <a href="/#nosotros">Nosotros</a>
+          <a href="/#menu">Menú</a>
+          <a href="/#especialidad">Café</a>
+          <a href="/#galeria">Galería</a>
+        </div>
+        <div class="foot-col">
+          <h4>Legal</h4>
+          <a href="/politica-de-privacidad">Política de Privacidad</a>
+          <a href="/condiciones-de-servicio">Condiciones de Servicio</a>
+        </div>
+        <div class="foot-col">
+          <h4>Social</h4>
+          <a href="https://www.instagram.com/alucafeteria/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ALU Café & Deli</span>
+      <span>Hecho por Hay Equipo IA</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

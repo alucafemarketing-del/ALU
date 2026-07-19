@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Política de Privacidad · ALU Café & Deli</title>
+<meta name="description" content="Política de Privacidad de ALU Café & Deli: qué datos recogemos, cómo los usamos y cómo solicitar su eliminación." />
+<meta name="robots" content="index, follow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --sage:#8a9a5e;
+    --sage-deep:#6f7d49;
+    --mint:#79c6bd;
+    --mint-soft:#a7dcd5;
+    --cream:#f6f1e7;
+    --cream-2:#efe7d6;
+    --wood:#b07a4f;
+    --ink:#2c2a24;
+    --ink-soft:#5c574c;
+    --line:rgba(44,42,36,.12);
+    --r:18px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Jost',sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:400;line-height:1.12;letter-spacing:-.01em}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .eyebrow{
+    font-size:.74rem;letter-spacing:.32em;text-transform:uppercase;
+    font-weight:500;color:var(--sage-deep);
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,241,231,.82);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Fraunces',serif}
+  .brand .mark{
+    width:38px;height:38px;border-radius:50%;
+    background:var(--mint);display:grid;place-items:center;flex:none;
+  }
+  .brand .mark svg{width:21px;height:21px}
+  .brand .name{font-size:1.4rem;letter-spacing:.18em;font-weight:500}
+  .brand .sub{font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-top:-2px}
+  .navlinks{display:flex;gap:34px;align-items:center}
+  .navlinks a{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);transition:color .2s}
+  .navlinks a:hover{color:var(--ink)}
+  .btn{
+    display:inline-block;padding:11px 24px;border-radius:100px;
+    background:var(--ink);color:var(--cream);
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    transition:transform .2s, background .2s;
+  }
+  .btn:hover{background:var(--sage-deep);transform:translateY(-1px)}
+
+  /* ---------- LEGAL HERO ---------- */
+  .legal-hero{padding:64px 0 30px;border-bottom:1px solid var(--line)}
+  .legal-hero h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:16px 0 14px}
+  .legal-hero h1 em{font-style:italic;color:var(--sage-deep)}
+  .legal-hero .updated{color:var(--ink-soft);font-size:.92rem;letter-spacing:.04em}
+
+  /* ---------- LEGAL BODY ---------- */
+  .legal{padding:56px 0 96px}
+  .legal-grid{display:grid;grid-template-columns:230px 1fr;gap:64px;align-items:start}
+  .toc{position:sticky;top:96px}
+  .toc h4{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-deep);margin-bottom:14px;font-family:'Jost',sans-serif;font-weight:600}
+  .toc a{display:block;color:var(--ink-soft);font-size:.9rem;padding:6px 0;transition:color .2s;border-left:2px solid transparent;padding-left:12px;margin-left:-14px}
+  .toc a:hover{color:var(--ink);border-left-color:var(--mint)}
+  .legal-content h2{font-size:clamp(1.5rem,3vw,2rem);margin:44px 0 14px;scroll-margin-top:96px}
+  .legal-content h2:first-child{margin-top:0}
+  .legal-content h3{font-size:1.2rem;margin:24px 0 8px}
+  .legal-content p{color:var(--ink-soft);font-size:1.03rem;margin-bottom:14px;max-width:66ch}
+  .legal-content ul{color:var(--ink-soft);font-size:1.03rem;margin:0 0 16px 0;padding-left:22px;max-width:66ch}
+  .legal-content li{margin-bottom:8px}
+  .legal-content a.inline{color:var(--sage-deep);text-decoration:underline;text-underline-offset:2px}
+  .legal-content strong{color:var(--ink);font-weight:600}
+  .callout{
+    background:var(--cream-2);border-radius:var(--r);padding:26px 30px;margin:22px 0;
+    border-left:4px solid var(--mint);
+  }
+  .callout h3{margin-top:0}
+  .callout p{margin-bottom:0;max-width:none}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--cream-2);padding:64px 0 32px;border-top:1px solid var(--line)}
+  .foot-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+  .foot-brand{max-width:34ch}
+  .foot-brand p{color:var(--ink-soft);margin-top:14px;font-size:.95rem}
+  .foot-links{display:flex;gap:60px;flex-wrap:wrap}
+  .foot-col h4{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-deep);margin-bottom:14px;font-family:'Jost',sans-serif;font-weight:600}
+  .foot-col a{display:block;color:var(--ink-soft);font-size:.95rem;padding:5px 0;transition:color .2s}
+  .foot-col a:hover{color:var(--ink)}
+  .foot-bottom{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem;color:var(--ink-soft)}
+
+  @media(max-width:900px){
+    .legal-grid{grid-template-columns:1fr;gap:32px}
+    .toc{position:static}
+    .navlinks{display:none}
+  }
+  @media(max-width:560px){
+    .wrap{padding:0 20px}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="/">
+        <span class="mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/>
+            <path d="M16 9h2.5a2.5 2.5 0 0 1 0 5H16"/>
+            <path d="M7 3c-.5 1 .5 1.5 0 2.5M11 3c-.5 1 .5 1.5 0 2.5"/>
+          </svg>
+        </span>
+        <span>
+          <span class="name">ALU</span>
+          <span class="sub">Café & Deli</span>
+        </span>
+      </a>
+      <div class="navlinks">
+        <a href="/#nosotros">Nosotros</a>
+        <a href="/#menu">Menú</a>
+        <a href="/#especialidad">Café</a>
+        <a href="/#galeria">Galería</a>
+        <a href="/#visitanos">Visitanos</a>
+      </div>
+      <a class="btn" href="/">Volver al inicio</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="legal-hero wrap">
+    <span class="eyebrow">Legal</span>
+    <h1>Política de <em>Privacidad</em></h1>
+    <p class="updated">Última actualización: 19 de julio de 2026</p>
+  </section>
+
+  <!-- BODY -->
+  <section class="legal wrap">
+    <div class="legal-grid">
+
+      <aside class="toc">
+        <h4>Contenido</h4>
+        <a href="#responsable">1. Responsable</a>
+        <a href="#datos">2. Datos que recogemos</a>
+        <a href="#uso">3. Cómo usamos tus datos</a>
+        <a href="#base-legal">4. Base legal</a>
+        <a href="#compartir">5. Con quién compartimos</a>
+        <a href="#conservacion">6. Conservación</a>
+        <a href="#eliminacion">7. Eliminación de datos</a>
+        <a href="#derechos">8. Tus derechos</a>
+        <a href="#cookies">9. Cookies</a>
+        <a href="#menores">10. Menores</a>
+        <a href="#cambios">11. Cambios</a>
+        <a href="#contacto">12. Contacto</a>
+      </aside>
+
+      <div class="legal-content">
+        <p>En <strong>ALU Café & Deli</strong> ("ALU", "nosotros") valoramos tu privacidad. Esta política explica qué información personal recogemos, con qué fines, con quién la compartimos y cómo podés ejercer tus derechos, incluido el de solicitar la eliminación de tus datos. Aplica a nuestro sitio <strong>alucafe.com</strong> y a las aplicaciones o integraciones que operamos en plataformas de Meta (Facebook e Instagram).</p>
+
+        <h2 id="responsable">1. Responsable del tratamiento</h2>
+        <p>El responsable del tratamiento de tus datos es ALU Café & Deli. Para cualquier consulta sobre esta política o sobre tus datos personales podés escribirnos a <a class="inline" href="mailto:hola@alucafe.com">hola@alucafe.com</a>.</p>
+
+        <h2 id="datos">2. Datos que recogemos</h2>
+        <p>Recogemos únicamente la información necesaria para prestar y mejorar nuestros servicios:</p>
+        <ul>
+          <li><strong>Datos que nos das directamente:</strong> nombre, correo electrónico, teléfono y el contenido de los mensajes cuando nos contactás, hacés una reserva o un pedido.</li>
+          <li><strong>Datos de plataformas de Meta:</strong> cuando interactuás con nuestra app o iniciás sesión mediante Facebook o Instagram, podemos recibir tu nombre público, foto de perfil, dirección de correo electrónico e identificador de usuario, según los permisos que autorices.</li>
+          <li><strong>Datos técnicos:</strong> tipo de dispositivo, navegador, dirección IP aproximada y datos de uso recogidos mediante cookies y tecnologías similares.</li>
+        </ul>
+
+        <h2 id="uso">3. Cómo usamos tus datos</h2>
+        <p>Tratamos tus datos personales con los siguientes fines:</p>
+        <ul>
+          <li>Gestionar reservas, pedidos y consultas.</li>
+          <li>Responder tus mensajes y brindarte atención.</li>
+          <li>Operar la integración con Facebook e Instagram (por ejemplo, mostrar contenido, permitir el inicio de sesión o responder mensajes).</li>
+          <li>Mejorar nuestro sitio, productos y experiencia de cliente.</li>
+          <li>Cumplir con obligaciones legales aplicables.</li>
+        </ul>
+        <p>No vendemos tus datos personales ni los usamos para fines distintos a los aquí descritos sin tu consentimiento.</p>
+
+        <h2 id="base-legal">4. Base legal</h2>
+        <p>Tratamos tus datos sobre la base de: tu <strong>consentimiento</strong> (por ejemplo, al autorizar permisos en Meta o suscribirte), la <strong>ejecución de un servicio</strong> que solicitás (una reserva o pedido), nuestro <strong>interés legítimo</strong> en operar y mejorar el negocio, y el <strong>cumplimiento de obligaciones legales</strong>.</p>
+
+        <h2 id="compartir">5. Con quién compartimos tus datos</h2>
+        <p>No compartimos tu información personal con terceros salvo en estos casos:</p>
+        <ul>
+          <li><strong>Proveedores de servicios</strong> que nos ayudan a operar (alojamiento web, mensajería, gestión de reservas), obligados a proteger tus datos.</li>
+          <li><strong>Meta Platforms, Inc.</strong> cuando usás funciones integradas con Facebook o Instagram, conforme a las políticas de dichas plataformas.</li>
+          <li><strong>Autoridades</strong>, cuando lo exija la ley.</li>
+        </ul>
+
+        <h2 id="conservacion">6. Conservación de los datos</h2>
+        <p>Conservamos tus datos únicamente el tiempo necesario para cumplir los fines descritos o mientras la ley lo requiera. Cuando dejan de ser necesarios, los eliminamos o anonimizamos de forma segura.</p>
+
+        <h2 id="eliminacion">7. Cómo solicitar la eliminación de tus datos</h2>
+        <div class="callout">
+          <h3>Eliminación de datos</h3>
+          <p>Podés solicitar la eliminación de todos los datos personales que tengamos sobre vos —incluidos los obtenidos a través de Facebook o Instagram— enviando un correo a <a class="inline" href="mailto:hola@alucafe.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20datos">hola@alucafe.com</a> con el asunto <strong>"Solicitud de eliminación de datos"</strong>. Procesaremos tu solicitud sin demora indebida y, a más tardar, dentro de los 30 días. Confirmaremos por correo cuando la eliminación se haya completado.</p>
+        </div>
+        <p>Si dejás de usar nuestra app o revocás sus permisos desde la configuración de tu cuenta de Facebook o Instagram, eliminaremos los datos asociados que ya no sean necesarios.</p>
+
+        <h2 id="derechos">8. Tus derechos</h2>
+        <p>Según tu jurisdicción, tenés derecho a acceder, rectificar, eliminar, limitar u oponerte al tratamiento de tus datos, así como a la portabilidad y a retirar tu consentimiento. Para ejercerlos, escribinos a <a class="inline" href="mailto:hola@alucafe.com">hola@alucafe.com</a>.</p>
+
+        <h2 id="cookies">9. Cookies</h2>
+        <p>Usamos cookies y tecnologías similares para el funcionamiento del sitio y para entender su uso. Podés configurar tu navegador para rechazarlas; algunas funciones podrían verse afectadas.</p>
+
+        <h2 id="menores">10. Menores</h2>
+        <p>Nuestros servicios no están dirigidos a menores de 13 años y no recogemos conscientemente sus datos. Si creés que un menor nos ha facilitado información, escribinos y la eliminaremos.</p>
+
+        <h2 id="cambios">11. Cambios en esta política</h2>
+        <p>Podemos actualizar esta política. Publicaremos la versión vigente en esta página con su fecha de actualización. Los cambios significativos se comunicarán por los medios adecuados.</p>
+
+        <h2 id="contacto">12. Contacto</h2>
+        <p>Ante cualquier duda sobre esta Política de Privacidad, escribinos a <a class="inline" href="mailto:hola@alucafe.com">hola@alucafe.com</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/">
+          <span class="mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/>
+              <path d="M16 9h2.5a2.5 2.5 0 0 1 0 5H16"/>
+              <path d="M7 3c-.5 1 .5 1.5 0 2.5M11 3c-.5 1 .5 1.5 0 2.5"/>
+            </svg>
+          </span>
+          <span><span class="name">ALU</span><span class="sub">Café & Deli</span></span>
+        </a>
+        <p>Café de especialidad y deli hecho a mano. Hola, ALU te está esperando.</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h4>Navegá</h4>
+          <a href="/#nosotros">Nosotros</a>
+          <a href="/#menu">Menú</a>
+          <a href="/#especialidad">Café</a>
+          <a href="/#galeria">Galería</a>
+        </div>
+        <div class="foot-col">
+          <h4>Legal</h4>
+          <a href="/politica-de-privacidad">Política de Privacidad</a>
+          <a href="/condiciones-de-servicio">Condiciones de Servicio</a>
+        </div>
+        <div class="foot-col">
+          <h4>Social</h4>
+          <a href="https://www.instagram.com/alucafeteria/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ALU Café & Deli</span>
+      <span>Hecho por Hay Equipo IA</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
